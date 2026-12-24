@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skinwise · Skincare & makeup discovery</title>
+<link rel="stylesheet" href="style.css?v=picks-5"><script defer src="picks.js?v=5"></script><script defer src="main.js?v=picks-5"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<button id="home" class="brand"><svg viewBox="0 0 40 40" width="38" height="38" fill="currentColor"><path d="M20 37C5 36 1 26 2 13Q22 17 20 37M22 35C20 18 26 10 39 8Q41 29 22 35M18 19Q7 9 20 1Q26 10 18 19"/></svg>Skinwise</button>
+<nav><button id="discover" class="active">Discover</button><button id="checker">Ingredient checker</button><button id="saved"><i data-i="heart"></i> Saved <span id="count"></span></button></nav>
+<div class="actions"><span class="country"><b>🇮🇳</b> India</span><button id="profile"><i data-i="user"></i><span>Skin profile</span></button></div>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="copy">
+<div class="eyebrow"><i data-i="spark"></i> INGREDIENT-FIRST BEAUTY</div>
+<h1>Find your <em>skin match.</em></h1>
+<p>Discover skincare and makeup with ingredient insights and prices across India.</p>
+<form id="search"><i data-i="search"></i><input type="search" aria-label="Search products" placeholder="Search products, ingredients or paste a Myntra link…" id="query" required maxlength="1000"><button>Search</button></form>
+<div class="trends">Popular <button>Vitamin C</button><button>Niacinamide</button><button>SPF 50</button></div>
+</div></section>
+<div id="cats"></div>
+<div class="heading"><h2 id="title"></h2><div class="tools"><button id="filters"><i data-i="filter"></i> Filters<span></span></button><label><i data-i="sort"></i><select aria-label="Sort results" id="sort"><option>Best match</option><option>Price low to high</option><option>Price high to low</option><option>Fewest flags</option></select></label></div></div>
+<p id="connection" hidden>Some catalogue files could not load. <a href="">Reload the page</a> to reconnect.</p>
+<div id="sources" aria-live="polite"></div>
+<section id="safety"><div class="safetyLead"><i data-i="shield"></i><div><button id="coverage">Safety checks <span>↗</span></button><div id="screening" role="status">Checking cases and recalls…</div></div></div><button id="batch">Check a batch</button></section>
+<div id="filterNotice" role="status"></div>
+<p hidden id="hairNote">We weigh cleansing and conditioning ingredients against potential concerns. A flag can indicate a personal sensitivity. Check the label for your own triggers.</p>
+<div id="choiceNote" role="status"></div><div id="grid"></div>
+<footer><span>Ingredient screening is limited. Always check the pack for changes and allergens.</span><button id="method">How we analyse</button></footer>
+</main>
+<dialog><button id="close" aria-label="Close"><i data-i="close"></i></button><div id="content"></div></dialog>
+<template id="profileForm"><form>
+<h2>Your skin profile</h2><p>Saved only in this browser. We use these preferences to rank products.</p>
+<label>Skin type<select name="skin"><option>All skin types</option><option>Dry</option><option>Oily</option><option>Combination</option><option>Sensitive</option></select></label>
+<label>Ingredients to avoid<input name="avoid" placeholder="e.g. fragrance, almond, lanolin"></label><small>Enter comma-separated names. Matching uses the exact text you enter, so include alternate names too.</small>
+<label><input type="checkbox" name="pregnant"> Avoid retinoids during pregnancy</label>
+<button class="primary">Save profile</button></form></template>
+<template id="filterForm"><form><h2>Filters</h2>
+<label>Maximum price (₹)<input type="number" min="1" name="max" placeholder="Any price"></label>
+<label>Marketplace<select name="shop"><option>All marketplaces</option><option>Amazon</option><option>Flipkart</option><option>Myntra</option><option>Purplle</option><option>Nykaa</option></select></label>
+<label><input type="checkbox" name="clear"> No flagged ingredients</label>
+<label><input type="checkbox" name="fresh"> Only recently fetched prices</label>
+<button class="primary">Apply filters</button><button type="button" id="reset">Clear filters</button></form></template>
+</body></html>
